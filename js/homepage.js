@@ -415,7 +415,7 @@ document.addEventListener('DOMContentLoaded', () => {
           const innerLink = card.querySelector('a[href*=".html"]');
           if (innerLink) href = innerLink.getAttribute('href');
         }
-        if (!href || href === '#' || href.endsWith('index.html') || href.includes('formulas') || href.includes('strategy')) return;
+        if (!href || href === '#' || href.endsWith('/') || href.endsWith('index.html') || href.includes('formulas') || href.includes('strategy')) return;
 
         totalTestsOnPage++;
         const filename = href.split('/').pop().split('?')[0];
